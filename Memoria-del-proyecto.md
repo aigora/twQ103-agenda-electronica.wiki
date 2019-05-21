@@ -3,4 +3,5 @@ El objetivo principal de este proyecto era crear una agenda electrónica que ayu
 
 A continuación se procede a explicar el funcionamiento del programa: 
 Para empezar pensamos en qué funciones queríamos que hiciera nuestra agenda electrónica. Decidimos que queríamos gestionar contactos, para ellos hicimos funciones de añadir/guardar alumno, funciones de eliminarlo, buscar un alumno especifico, otra ara ordenar los guardados segun el criterio que quisiesemos y una ultima que mostrara los alumnos guardades en el momento que se requieren.
-Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones. 
+Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones.
+La primera fucion que programamos fue la añadir un alumno, para ello creamos una estructura con las variables que iba a tener cada alumno, nombre, apellido, matricula, nota1 y nota2. Luego hicimos la funcion pedir alumno, en la que pedimos al usuario cada uno de los datos del alumno, y con otra funcion contamos el numero de alumnos que llevamos.
