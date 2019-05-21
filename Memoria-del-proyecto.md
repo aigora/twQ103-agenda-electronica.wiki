@@ -6,3 +6,10 @@ Para empezar pensamos en qué funciones queríamos que hiciera nuestra agenda el
 Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones.
 La primera fucion que programamos fue la añadir un alumno, para ello creamos una estructura con las variables que iba a tener cada alumno, nombre, apellido, matricula, nota1 y nota2. Luego hicimos la funcion pedir alumno, en la que pedimos al usuario cada uno de los datos del alumno, y con otra funcion contamos el numero de alumnos que llevamos.
 La segunda opcion es la de mostrar la ficha, esta opcion mostrara todos lo alumnos que previamente se han añadido, aqui programamos la funcion mostrar ficha, que mediante un bucle for y otra funcion mostrar alumno, imprime los datos de todos los alumnos guardados.
+
+
+
+
+
+
+En la cuarta opción lo primero que nos preguntan es en que dato del alumno queremos basarnos para ordenar a los alumnos. Se hace una llamada a la función Menu2(), que nos muestra por pantalla las opciones entre las que podemos escoger para ordenar a los alumnos. En dicha función se nos pide que elijamos una opción, hasta que la opción elegida sea una de las posibles, esto lo logramos con un bucle do while. La función devuelve un número al main. Dicho número sirve como argumento para la siguiente función a la que se llama, MostrarTodosAlumnos. Esta función imprime todos los datos de todos los alumnos que se han introducido, con ayuda de un bucle for.
