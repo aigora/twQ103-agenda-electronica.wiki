@@ -3,7 +3,7 @@ Hola Buenas.
 El objetivo principal de este proyecto era crear una agenda electrónica que ayudase a profesores a organizar los datos de sus alumnos. Para ello, hemos programado con estructuras, funciones, ficheros y punteros. La razón por la que hemos usado punteros es que hemos usado tantas funciones, funciones que llaman a funciones, y funciones a las que se las llama varias veces, que realizar el proyecto con punteros nos ha parecido apropiado.
 
 A continuación se procede a explicar el funcionamiento del programa: 
-Para empezar pensamos en qué funciones queríamos que hiciera nuestra agenda electrónica. Decidimos que queríamos gestionar contactos, para ello hicimos funciones de añadir/guardar alumno, funciones de eliminarlo, buscar un alumno especifico, otra para ordenar los guardados segun el criterio que quisiesemos y una ultima que mostrara los alumnos guardaos en el momento que se requieren. Para ello se creará un fichero que será donde se almacenan los datos durante la ejecucion del programa. Programamos la función LeerTodosAlumnos que lleva consigo la funcion leer alumno, la cual toma del fichero los datos del alumno.
+Para empezar pensamos en qué funciones queríamos que hiciera nuestra agenda electrónica. Decidimos que queríamos gestionar contactos, para ello hicimos funciones de añadir/guardar alumno, funciones de eliminarlo, buscar un alumno especifico, otra para ordenar los guardados segun el criterio que quisiesemos y una ultima que mostrara los alumnos guardaos en el momento que se requieren. Para ello se creará un fichero que será donde se almacenan los datos durante la ejecucion del programa. Con esto no tenemos necesidad de tener un fichero creado, ya que se crea solo, por ello no hemos subido ningun archivo de texto. Programamos la función LeerTodosAlumnos que lleva consigo la funcion leer alumno, la cual toma del fichero los datos del alumno.
 
 Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones:
 
@@ -11,7 +11,7 @@ La primera fucion que programamos fue la de añadir un alumno, para ello creamos
 
 La segunda opcion es la de mostrar la ficha, esta opcion mostrará todos lo alumnos que previamente se han añadido. Aqui programamos la funcion MostrarTodosAlumnos, que mediante un bucle for imprime todos los alumnos que han sido introducidos.
 
-
+En la opción 3 se pregunta por el dato del alumno por el que se desea buscar al alumno y se ejecuta la funcion buscar alumno. En esta funcion se ejecuta la funcion de menu que mostrata por pantalla el menu para elegir con un switch-case. Una vez elegida la opcion se ejecuta la funcion comparar alumno, que compara el dato introducido con todos los almacenados y si lo encuentra lo imprime por pantalla.
 
 En la cuarta opcion lo primero que nos preguntan es en qué dato del alumno queremos basarnos para ordenar a los alumnos. Se hace una llamada a la función Menu2(), que nos muestra por pantalla las opciones entre las que podemos escoger para ordenar a los alumnos. En dicha función se nos pide que elijamos una opción, hasta que la opción elegida sea una de las posibles, esto lo logramos con un bucle do while. La función devuelve un número al main. Dicho número sirve como argumento para la siguiente función a la que se llama, MostrarTodosAlumnos. Esta función imprime todos los datos de todos los alumnos que se han introducido, con ayuda de un bucle for.
 
