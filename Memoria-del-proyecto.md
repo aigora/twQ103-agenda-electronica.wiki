@@ -15,7 +15,7 @@ La segunda opcion es la de mostrar la ficha, esta opcion mostrará todos lo alum
 
 En la cuarta opcion lo primero que nos preguntan es en qué dato del alumno queremos basarnos para ordenar a los alumnos. Se hace una llamada a la función Menu2(), que nos muestra por pantalla las opciones entre las que podemos escoger para ordenar a los alumnos. En dicha función se nos pide que elijamos una opción, hasta que la opción elegida sea una de las posibles, esto lo logramos con un bucle do while. La función devuelve un número al main. Dicho número sirve como argumento para la siguiente función a la que se llama, MostrarTodosAlumnos. Esta función imprime todos los datos de todos los alumnos que se han introducido, con ayuda de un bucle for.
 
-En el la opción 5 se va a eliminar uno de los alumnos guardados, para ello incialmente se pide cual de los alumnos se quiere eliminar y se muestra la lista numerada con la funcion mostrar todos los alumnos. Una vez seleccionado el alumno a eliminar, se procede a eliminarlo mediante la funcion eliminar alumno, la cual a través de un bucle for lo busca y lo elimina. Por ultimo se muestra la ficha con el alumno ya eliminado.
+En la opción 5 se va a eliminar uno de los alumnos guardados, para ello incialmente se pide cual de los alumnos se quiere eliminar y se muestra la lista numerada con la funcion mostrar todos los alumnos. Una vez seleccionado el alumno a eliminar, se procede a eliminarlo mediante la funcion EliminarAlumno, la cual a través de un bucle for lo busca y lo elimina. Por ultimo se muestra por pantalla la ficha con el alumno ya eliminado.
 
 
 Para entender mejor el programa hemos añadido un diagrama de flujo.
