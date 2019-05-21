@@ -1,4 +1,5 @@
-Hola Buenas
+Hola Buenas.
+
 El objetivo principal de este proyecto era crear una agenda electrónica que ayudase a profesores a organizar los datos de sus alumnos. Para ello, hemos programado con estructuras, funciones, ficheros y punteros. La razón por la que hemos usado punteros es que hemos usado tantas funciones, funciones que llaman a funciones, y funciones a las que se las llama varias veces, que realizar el proyecto con punteros nos ha parecido apropiado.
 
 A continuación se procede a explicar el funcionamiento del programa: 
@@ -12,10 +13,10 @@ La segunda opcion es la de mostrar la ficha, esta opcion mostrará todos lo alum
 
 
 
-
-
-
 En la cuarta opcion lo primero que nos preguntan es en qué dato del alumno queremos basarnos para ordenar a los alumnos. Se hace una llamada a la función Menu2(), que nos muestra por pantalla las opciones entre las que podemos escoger para ordenar a los alumnos. En dicha función se nos pide que elijamos una opción, hasta que la opción elegida sea una de las posibles, esto lo logramos con un bucle do while. La función devuelve un número al main. Dicho número sirve como argumento para la siguiente función a la que se llama, MostrarTodosAlumnos. Esta función imprime todos los datos de todos los alumnos que se han introducido, con ayuda de un bucle for.
 
 En el la opción 5 se va a eliminar uno de los alumnos guardados, para ello incialmente se pide cual de los alumnos se quiere eliminar y se muestra la lista numerada con la funcion mostrar todos los alumnos. Una vez seleccionado el alumno a eliminar, se procede a eliminarlo mediante la funcion eliminar alumno, la cual a través de un bucle for lo busca y lo elimina. Por ultimo se muestra la ficha con el alumno ya eliminado.
-Todo el menu esta dentro de un buvle do-while que ejecutara el menu mientras no pulsemos el 0.
+
+
+Para entender mejor el programa hemos añadido un diagrama de flujo.
+![](https://github.com/aigora/twQ103-agenda-electronica/blob/master/Diagrama%20de%20flujo.png)
