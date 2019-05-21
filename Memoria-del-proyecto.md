@@ -5,11 +5,12 @@ El objetivo principal de este proyecto era crear una agenda electrónica que ayu
 A continuación se procede a explicar el funcionamiento del programa: 
 Para empezar pensamos en qué funciones queríamos que hiciera nuestra agenda electrónica. Decidimos que queríamos gestionar contactos, para ello hicimos funciones de añadir/guardar alumno, funciones de eliminarlo, buscar un alumno especifico, otra para ordenar los guardados segun el criterio que quisiesemos y una ultima que mostrara los alumnos guardaos en el momento que se requieren. El fichero ficha.txt contiene 3 alumnos inicialmente. Programamos la función LeerTodosAlumnos que lleva consigo la funcion leer alumno, la cual toma del fichero los datos del alumno.
 
-Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones:https://github.com/aigora/twQ103-agenda-electronica/commit/65a3f84f1eb0c28cdd34cd66944a81114e5b5c0a
+Inicialmente se creo el menu principal, con un switch-case en el que se estructuraban las diferentes opciones:     https://github.com/aigora/twQ103-agenda-electronica/commit/65a3f84f1eb0c28cdd34cd66944a81114e5b5c0a
 
 La primera fucion que programamos fue la de añadir un alumno, para ello creamos una estructura con las variables que iba a tener cada alumno, nombre, apellido, matricula, nota1 y nota2. Luego hicimos la funcion PedirAlumno, en la que pedimos al usuario cada uno de los datos del alumno, y con otra funcion (NuevoAlumno) contamos el numero de alumnos que llevamos.
 
 La segunda opcion es la de mostrar la ficha, esta opcion mostrará todos lo alumnos que previamente se han añadido. Aqui programamos la funcion MostrarTodosAlumnos, que mediante un bucle for imprime todos los alumnos que han sido introducidos.
+![](https://github.com/aigora/twQ103-agenda-electronica/commit/22c05d9ad91d395d46f3dd0b6e74f829c61be5fc)
 
 En la opción 3 se pregunta por el dato del alumno por el que se desea buscar al alumno y se ejecuta la funcion buscar alumno. En esta funcion se ejecuta la funcion de menu que mostrata por pantalla el menu para elegir con un switch-case. Una vez elegida la opcion se ejecuta la funcion comparar alumno, que compara el dato introducido con todos los almacenados y si lo encuentra lo imprime por pantalla.
 
